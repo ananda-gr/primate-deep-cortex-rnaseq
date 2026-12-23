@@ -66,4 +66,4 @@ He, Z. et al. (2017). Comprehensive transcriptome analysis of neocortical layers
 
 ## Authors
 
-Ananda Grumbach · Guillaume ([@mildgill](https://github.com/mildgill)) — ETH Zurich
+Ananda Grumbach · Guillaume Meyer · Antonio Reis — ETH Zurich
