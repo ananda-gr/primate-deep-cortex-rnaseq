@@ -2,7 +2,7 @@
 
 Comparative RNA-seq analysis of cortical layers **L5 and L6** across three primate species, asking:
 
-> **Do deep-layer gene expression profiles differ more between species or between layers — and which genes and pathways distinguish humans from other primates?**
+> **Do deep-layer gene expression profiles differ more between species or between layers; which genes and pathways distinguish humans from other primates?**
 
 Course project, *Systems Genomics*, MSc Computational Biology and Bioinformatics, ETH Zurich (autumn 2026).
 
@@ -66,4 +66,4 @@ He, Z. et al. (2017). Comprehensive transcriptome analysis of neocortical layers
 
 ## Authors
 
-Ananda Grumbach · Guillaume Meyer · Antonio Reis — ETH Zurich
+Ananda Grumbach · Guillaume Meyer · Antonio Reis 
